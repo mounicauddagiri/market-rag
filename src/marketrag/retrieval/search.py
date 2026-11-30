@@ -10,6 +10,7 @@ from pgvector import Vector
 from pgvector.psycopg import register_vector
 from rank_bm25 import BM25Okapi
 
+from marketrag.retrieval.rerank import rerank
 from marketrag.retrieval.route import route
 
 load_dotenv()
@@ -17,7 +18,8 @@ DB_URL = os.environ["DATABASE_URL"]
 client = ollama.Client(host=os.environ["OLLAMA_HOST"])
 MODEL = os.environ["EMBED_MODEL"]
 MODE = os.environ.get("SEARCH_MODE", "vector")  # "hybrid" or "vector"
-POOL = 20    # candidates taken from each ranker before fusion
+POOL = 20    # candidates taken from each ranker before fusion / reranking
+RERANK = os.environ.get("RERANK", "1") == "1"
 RRF_K = 60
 
 COLUMNS = "id, company, ticker, form_type, fiscal_year, section, source_url, content"
@@ -106,17 +108,20 @@ def rrf(rankings: list[list[dict]], k: int = RRF_K) -> list[dict]:
 def search(question: str, k: int = 5, ticker: str | list[str] | None = None,
            year: int | None = None, form_type: str | None = None) -> list[dict]:
     tickers = [ticker] if isinstance(ticker, str) else ticker
-    if MODE != "hybrid":
-        return vector_search(question, k, tickers, year, form_type)
-    vec = vector_search(question, POOL, tickers, year, form_type)
-    kw = keyword_search(question, POOL, tickers, year, form_type)
-    return rrf([vec, kw])[:k]
+    n = POOL if RERANK else k
+    if MODE == "hybrid":
+        vec = vector_search(question, POOL, tickers, year, form_type)
+        kw = keyword_search(question, POOL, tickers, year, form_type)
+        candidates = rrf([vec, kw])[:max(n, k)]
+    else:
+        candidates = vector_search(question, n, tickers, year, form_type)
+    return rerank(question, candidates, k) if RERANK else candidates[:k]
 
 
 if __name__ == "__main__":
     question = " ".join(sys.argv[1:]) or "What are Apple's main risk factors?"
     r = route(question)
-    print(f"mode={MODE} route: tickers={r.tickers} form_type={r.form_type}")
+    print(f"mode={MODE} rerank={RERANK} route: tickers={r.tickers} form_type={r.form_type}")
     for i, row in enumerate(search(question, ticker=r.tickers, form_type=r.form_type), 1):
         print(f"\n[{i}] {row['ticker']} {row['form_type']} {row['fiscal_year']} | "
               f"{row['section']} | score={row['score']:.3f}")
