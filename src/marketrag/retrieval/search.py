@@ -18,7 +18,7 @@ DB_URL = os.environ["DATABASE_URL"]
 client = ollama.Client(host=os.environ["OLLAMA_HOST"])
 MODEL = os.environ["EMBED_MODEL"]
 MODE = os.environ.get("SEARCH_MODE", "vector")  # "hybrid" or "vector"
-POOL = 20    # candidates taken from each ranker before fusion / reranking
+POOL = 30    # candidates taken from each ranker before fusion / reranking
 RERANK = os.environ.get("RERANK", "1") == "1"
 RRF_K = 60
 
@@ -115,7 +115,12 @@ def search(question: str, k: int = 5, ticker: str | list[str] | None = None,
         candidates = rrf([vec, kw])[:max(n, k)]
     else:
         candidates = vector_search(question, n, tickers, year, form_type)
-    return rerank(question, candidates, k) if RERANK else candidates[:k]
+    if not RERANK:
+        return candidates[:k]
+    # Blend reranker order with retrieval order: the reranker underrates dense
+    # number tables, so a chunk ranked first by vector search must not sink to 12th.
+    reranked = rerank(question, candidates, len(candidates))
+    return rrf([candidates, reranked])[:k]
 
 
 if __name__ == "__main__":

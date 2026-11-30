@@ -1,0 +1,270 @@
+{
+  "summary": {
+    "retrieval_hit_rate@5": 0.75,
+    "answer_keyword_rate": 0.67,
+    "citation_rate": 1.0,
+    "false_refusal_rate": 0.25,
+    "correct_refusal_rate": 1.0,
+    "median_seconds": 9.0
+  },
+  "rows": [
+    {
+      "id": "o01",
+      "question": "How much did Apple's iPhone net sales come to in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [1], Apple's iPhone net sales for 2026 were $254,098 million.\n\n[1]",
+      "refused": false,
+      "seconds": 12.2,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o02",
+      "question": "What was Apple's total gross margin percentage in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [2], the total gross margin percentage for 2026 was 48.8%. [2]\n\nThis increase in gross margin percentage was due to a combination of factors, including product mix and tariff refunds, partially offset by higher costs, including memory. [1]\n\nThe gross margin percentage for products increased to 39.3% in 2026, while the gross margin percentage for services increased to 76.2%. [2]\n\nThese changes in gross margin percentage contributed to the overall increase in total gross margin percentage for 2026. [2]",
+      "refused": false,
+      "seconds": 13.3,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o03",
+      "question": "What was Apple's operating income in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [4], Apple's operating income for 2026 was $158,063 million.\n\n[4]",
+      "refused": false,
+      "seconds": 6.2,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o04",
+      "question": "Approximately how many full-time equivalent employees did Apple have at the end of fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the passage [2], Apple had approximately 167,000 full-time equivalent employees as of September 26, 2026. [2]",
+      "refused": false,
+      "seconds": 8.8,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o05",
+      "question": "What was JPMorgan's book value per share at the end of 2025?",
+      "answerable": true,
+      "answer": "JPMorgan's book value per share at the end of 2025 was $126.99 [4].\n\nThe book value per share increased by $10.92 from $116.07 in 2024 [4].\n\nThe increase in book value per share was 9% compared to the prior year [4].",
+      "refused": false,
+      "seconds": 13.2,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o06",
+      "question": "What was JPMorgan's market capitalization at the end of 2025?",
+      "answerable": true,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 9.2,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": false,
+      "answer_has_keyword": false,
+      "cited": false
+    },
+    {
+      "id": "o07",
+      "question": "What were JPMorgan's total assets at the end of 2025?",
+      "answerable": true,
+      "answer": "According to [1], the total assets at the end of 2025 were $2,195,248 million.\n\n[1]",
+      "refused": false,
+      "seconds": 11.6,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": false,
+      "cited": true
+    },
+    {
+      "id": "o08",
+      "question": "What return on common equity did JPMorgan report for 2025?",
+      "answerable": true,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 7.7,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": null
+      },
+      "retrieval_hit": false,
+      "answer_has_keyword": false,
+      "cited": false
+    },
+    {
+      "id": "o09",
+      "question": "What were Goldman Sachs's operating expenses in the third quarter of 2026?",
+      "answerable": true,
+      "answer": "According to [3], Goldman Sachs's operating expenses in the third quarter of 2026 were $11.31 billion.\n\n[3] also states that this is a 20% increase from the third quarter of 2025, primarily reflecting significantly higher transaction based expenses and higher compensation and benefits expenses (reflecting improved operating performance). [3]\n\nAdditionally, [5] confirms that Goldman Sachs's operating expenses in the third quarter of 2026 were $11.31 billion, which is a 20% increase from the third quarter of 2025. [5]",
+      "refused": false,
+      "seconds": 13.4,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o10",
+      "question": "How much net earnings did Goldman Sachs report for the first nine months of 2026?",
+      "answerable": true,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 6.2,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": false,
+      "answer_has_keyword": false,
+      "cited": false
+    },
+    {
+      "id": "o11",
+      "question": "What were Goldman Sachs's total assets as of September 2026?",
+      "answerable": true,
+      "answer": "According to the table in [2], Goldman Sachs's total assets as of September 2026 were $2,180,426 million.\n\n[2]",
+      "refused": false,
+      "seconds": 9.8,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": null
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o12",
+      "question": "How much were Goldman Sachs's total net revenues for full-year 2025?",
+      "answerable": true,
+      "answer": "According to [1], Goldman Sachs's total net revenues for full-year 2025 were $58.28 billion, 9% higher than 2024.\n\n[1]",
+      "refused": false,
+      "seconds": 9.8,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "o13",
+      "question": "What was Apple's total net sales in fiscal 2019?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 8.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      }
+    },
+    {
+      "id": "o14",
+      "question": "How much did JPMorgan's CEO earn in total compensation in 2025?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 7.6,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": null
+      }
+    },
+    {
+      "id": "o15",
+      "question": "Who is the CEO of Morgan Stanley?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 3.6,
+      "route": {
+        "tickers": null,
+        "form_type": null
+      }
+    },
+    {
+      "id": "o16",
+      "question": "What will Apple's stock price be next year?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 8.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": null
+      }
+    }
+  ]
+}

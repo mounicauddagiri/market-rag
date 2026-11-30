@@ -40,3 +40,4 @@ Held-out set with B4 (vector): hit@5 0.58, keyword 0.50, false refusal 0.50.
 - 2026-11-30: Repo rebuilt after losing unpushed work. Always push after committing.
 - 2026-11-30: Default search mode set to vector; hybrid parked after held-out runs hung.
 - 2026-11-30: Cross-encoder reranking (bge-reranker-base, top 20 -> 5) on by default. Hard 0.87/0.80, held-out 0.75/0.75 (was 0.58/0.50).
+- 2026-11-30: R2 = rerank fused with vector order (RRF), pool 30. Hard 1.00/0.87, held-out 0.75/0.67 (o07 row misread by LLM). Added eval/diagnose.py.
