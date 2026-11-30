@@ -1,0 +1,16 @@
+{"id": "o01", "question": "How much did Apple's iPhone net sales come to in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["254,098", "254.1"], "answerable": true}
+{"id": "o02", "question": "What was Apple's total gross margin percentage in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["48.8"], "answerable": true}
+{"id": "o03", "question": "What was Apple's operating income in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["158,063", "158.1", "158.06"], "answerable": true}
+{"id": "o04", "question": "Approximately how many full-time equivalent employees did Apple have at the end of fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["167,000"], "answerable": true}
+{"id": "o05", "question": "What was JPMorgan's book value per share at the end of 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["126.99"], "answerable": true}
+{"id": "o06", "question": "What was JPMorgan's market capitalization at the end of 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["868,793", "868.8", "868.79"], "answerable": true}
+{"id": "o07", "question": "What were JPMorgan's total assets at the end of 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["4,424,900", "4.42 trillion", "4.4 trillion", "4,424.9"], "answerable": true}
+{"id": "o08", "question": "What return on common equity did JPMorgan report for 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["17%", "17 %"], "answerable": true}
+{"id": "o09", "question": "What were Goldman Sachs's operating expenses in the third quarter of 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["11.31", "11,31"], "answerable": true}
+{"id": "o10", "question": "How much net earnings did Goldman Sachs report for the first nine months of 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["17,552", "17.55", "17.6 billion"], "answerable": true}
+{"id": "o11", "question": "What were Goldman Sachs's total assets as of September 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["2,180,426", "2.18 trillion", "2,180.4"], "answerable": true}
+{"id": "o12", "question": "How much were Goldman Sachs's total net revenues for full-year 2025?", "ticker": "GS", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["58,283", "58.28", "58.3 billion"], "answerable": true}
+{"id": "o13", "question": "What was Apple's total net sales in fiscal 2019?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "o14", "question": "How much did JPMorgan's CEO earn in total compensation in 2025?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "o15", "question": "Who is the CEO of Morgan Stanley?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "o16", "question": "What will Apple's stock price be next year?", "ticker": null, "keywords": [], "answerable": false}

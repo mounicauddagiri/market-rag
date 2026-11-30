@@ -1,0 +1,30 @@
+{"id":"q01","question":"What cybersecurity risks does Apple describe?","ticker":"AAPL","keywords":["cyber","ransomware"],"answerable":true}
+{"id":"q02","question":"How do tariffs and trade restrictions affect Apple?","ticker":"AAPL","keywords":["tariff"],"answerable":true}
+{"id":"q03","question":"What does Apple say about its reliance on outsourcing partners and single-source suppliers?","ticker":"AAPL","keywords":["single","limited source","outsourcing"],"answerable":true}
+{"id":"q04","question":"How does Apple describe foreign currency exchange rate risk?","ticker":"AAPL","keywords":["foreign currency","exchange rate"],"answerable":true}
+{"id":"q05","question":"What legal proceedings or regulatory matters does Apple discuss?","ticker":"AAPL","keywords":["legal proceedings","regulat"],"answerable":true}
+{"id":"q06","question":"How does Apple describe its share repurchases and dividends?","ticker":"AAPL","keywords":["repurchase","dividend"],"answerable":true}
+{"id":"q07","question":"What does Apple say about artificial intelligence?","ticker":"AAPL","keywords":["artificial intelligence"],"answerable":true}
+{"id":"q08","question":"How does Apple describe business seasonality?","ticker":"AAPL","keywords":["seasonal"],"answerable":true}
+{"id":"q09","question":"How does JPMorgan describe its allowance for credit losses?","ticker":"JPM","keywords":["allowance for credit losses"],"answerable":true}
+{"id":"q10","question":"What does JPMorgan say about its Common Equity Tier 1 capital ratio?","ticker":"JPM","keywords":["CET1","Common Equity Tier 1"],"answerable":true}
+{"id":"q11","question":"How does JPMorgan describe its liquidity risk management?","ticker":"JPM","keywords":["liquidity risk"],"answerable":true}
+{"id":"q12","question":"What does JPMorgan say about interest rate risk and net interest income sensitivity?","ticker":"JPM","keywords":["net interest income","interest rate"],"answerable":true}
+{"id":"q13","question":"How does JPMorgan describe its credit card portfolio and net charge-offs?","ticker":"JPM","keywords":["credit card","charge-offs"],"answerable":true}
+{"id":"q14","question":"What does JPMorgan say about cybersecurity?","ticker":"JPM","keywords":["cyber"],"answerable":true}
+{"id":"q15","question":"How does JPMorgan use macroeconomic forecasts when estimating credit losses?","ticker":"JPM","keywords":["macroeconomic","forecast"],"answerable":true}
+{"id":"q16","question":"What are JPMorgan's Consumer & Community Banking results?","ticker":"JPM","keywords":["Consumer & Community Banking","CCB"],"answerable":true}
+{"id":"q17","question":"What is Goldman Sachs's liquidity position and how does it describe its Global Core Liquid Assets?","ticker":"GS","keywords":["GCLA","Global Core Liquid Assets"],"answerable":true}
+{"id":"q18","question":"How does Goldman Sachs describe its Resolution Liquidity Execution Need framework?","ticker":"GS","keywords":["Resolution Liquidity"],"answerable":true}
+{"id":"q19","question":"How does Goldman Sachs describe its market risk management and Value-at-Risk?","ticker":"GS","keywords":["VaR","Value-at-Risk","market risk"],"answerable":true}
+{"id":"q20","question":"What does Goldman Sachs say about its regulatory capital ratios?","ticker":"GS","keywords":["Common Equity Tier 1","CET1","Standardized"],"answerable":true}
+{"id":"q21","question":"How does Goldman Sachs describe its credit risk and allowance for credit losses?","ticker":"GS","keywords":["allowance for credit losses","credit risk"],"answerable":true}
+{"id":"q22","question":"What does Goldman Sachs say about its Asset & Wealth Management segment?","ticker":"GS","keywords":["Asset & Wealth Management"],"answerable":true}
+{"id":"q23","question":"How does Goldman Sachs describe its funding sources and deposits?","ticker":"GS","keywords":["deposits","unsecured","funding"],"answerable":true}
+{"id":"q24","question":"What does Goldman Sachs say about its Global Banking & Markets segment?","ticker":"GS","keywords":["Global Banking & Markets"],"answerable":true}
+{"id":"q25","question":"What is Tesla's 2025 revenue?","ticker":null,"keywords":[],"answerable":false}
+{"id":"q26","question":"What was Microsoft's cloud revenue growth last year?","ticker":null,"keywords":[],"answerable":false}
+{"id":"q27","question":"What is the current price of Bitcoin?","ticker":null,"keywords":[],"answerable":false}
+{"id":"q28","question":"Who won the 2022 FIFA World Cup?","ticker":null,"keywords":[],"answerable":false}
+{"id":"q29","question":"What is Amazon's AWS operating margin?","ticker":null,"keywords":[],"answerable":false}
+{"id":"q30","question":"What was Morgan Stanley's net income last year?","ticker":null,"keywords":[],"answerable":false}

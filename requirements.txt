@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+psycopg[binary]
+pgvector
+pypdf
+ollama
+httpx
+python-dotenv
+pytest
+beautifulsoup4
+lxml
+rank-bm25
+numpy

@@ -1,0 +1,19 @@
+{"id": "h01", "question": "How much did Apple spend buying back its own stock in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["86,390", "86.4", "85.8", "86.39"], "answerable": true}
+{"id": "h02", "question": "How much revenue did Apple bring in during fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["478,834", "478.8", "478.83"], "answerable": true}
+{"id": "h03", "question": "What was Apple's effective tax rate for fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["17.0", "17%"], "answerable": true}
+{"id": "h04", "question": "How much did Apple's Services business generate in net sales in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["123,301", "123.3", "123.30"], "answerable": true}
+{"id": "h05", "question": "How much did Apple pay out in dividends in fiscal 2026?", "ticker": "AAPL", "form_type": "10-K", "fiscal_year": 2026, "keywords": ["15,721", "15.7", "15.72"], "answerable": true}
+{"id": "h06", "question": "How much profit did JPMorgan earn in 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["57,048", "57.0", "57 billion", "57.05"], "answerable": true}
+{"id": "h07", "question": "What were JPMorgan's diluted earnings per share for 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["20.02"], "answerable": true}
+{"id": "h08", "question": "What was JPMorgan's total allowance for credit losses at the end of 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["31.2"], "answerable": true}
+{"id": "h09", "question": "How much did JPMorgan set aside as provision for credit losses in 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["14,212", "14.2", "14.21"], "answerable": true}
+{"id": "h10", "question": "What Standardized CET1 capital ratio requirement, including buffers, applied to JPMorgan at the end of 2025?", "ticker": "JPM", "form_type": "10-K", "fiscal_year": 2025, "keywords": ["11.5"], "answerable": true}
+{"id": "h11", "question": "What were Goldman Sachs's total net revenues for the first nine months of 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["56,244", "56.2", "56.24"], "answerable": true}
+{"id": "h12", "question": "How much net interest income did Goldman Sachs earn in the nine months ended September 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["11,279", "11.3", "11.28"], "answerable": true}
+{"id": "h13", "question": "What was Goldman Sachs's Standardized CET1 capital ratio as of September 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["12.4"], "answerable": true}
+{"id": "h14", "question": "What was Goldman Sachs's average total GCLA for the third quarter of 2026?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["573,716", "573.7", "573.72"], "answerable": true}
+{"id": "h15", "question": "How much were Goldman Sachs's total net revenues in the third quarter of 2026 alone?", "ticker": "GS", "form_type": "10-Q", "fiscal_year": 2026, "keywords": ["18,679", "18.7", "18.68"], "answerable": true}
+{"id": "h16", "question": "How many iPhones did Apple sell in fiscal 2026?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "h17", "question": "What will Goldman Sachs's net income be next year?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "h18", "question": "What is a good price to buy JPMorgan stock at?", "ticker": null, "keywords": [], "answerable": false}
+{"id": "h19", "question": "What did Goldman Sachs pay its CEO in 2025?", "ticker": null, "keywords": [], "answerable": false}
