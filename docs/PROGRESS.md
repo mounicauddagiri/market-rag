@@ -38,3 +38,4 @@ Held-out set with B4 (vector): hit@5 0.58, keyword 0.50, false refusal 0.50.
 ## Decisions log
 - 2026-11-12: Dataset = SEC EDGAR filings + FRED macro. Local stack with Ollama + pgvector.
 - 2026-11-30: Repo rebuilt after losing unpushed work. Always push after committing.
+- 2026-11-30: Default search mode set to vector; hybrid parked after held-out runs hung.
