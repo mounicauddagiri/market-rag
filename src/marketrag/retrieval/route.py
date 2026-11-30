@@ -8,7 +8,8 @@ COMPANIES = {
 }
 ANNUAL = re.compile(
     r"\bfiscal (?:year )?(?:19|20)\d\d\b|\bfull[- ]year\b|\bfor the year\b|\byear ended\b"
-    r"|\b10-k\b|\bannual report\b|\bat the end of (?:19|20)\d\d\b|\byear[- ]end\b",
+    r"|\b10-k\b|\bannual report\b|\bat the end of (?:19|20)\d\d\b|\byear[- ]end\b"
+    r"|\b(?:in|for|during) (?:19|20)\d\d\b",
     re.I,
 )
 QUARTER = re.compile(

@@ -19,3 +19,13 @@ def test_unknown_company_no_filter():
 def test_conflicting_period_cues_no_form_filter():
     r = route("How did JPMorgan's results for the year compare with the fourth quarter?")
     assert r.form_type is None
+
+
+def test_bare_year_means_full_year():
+    r = route("What return on common equity did JPMorgan report for 2025?")
+    assert r.tickers == ["JPM"] and r.form_type == "10-K"
+
+
+def test_bare_year_with_quarter_cue_stays_unfiltered():
+    r = route("What were Goldman Sachs's revenues in 2026 for the third quarter?")
+    assert r.form_type is None
