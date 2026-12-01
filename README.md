@@ -7,6 +7,8 @@ Ask questions about SEC filings and get answers with citations, using a pipeline
 
 The corpus is 9 filings (latest 10-K and two 10-Qs each for Apple, JPMorgan Chase and Goldman Sachs), split into 3,078 chunks. When the answer is not in the filings, the system says **"Not found in the documents."** instead of guessing.
 
+![MarketRAG demo: asking a question, then clicking a citation to see its source](docs/demo.gif)
+
 ## Architecture
 
 ```mermaid
