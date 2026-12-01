@@ -19,14 +19,14 @@ Check off items as done. Work top to bottom.
 - [x] 30 test questions; baseline eval numbers
 
 ## Phase 2: Quality
-- [ ] Hybrid search + reranking; before/after eval table (hybrid built, decision pending)
+- [x] Hybrid search + reranking; before/after eval table
 - [x] Metadata filters (company, year)
 - [ ] Tracing with Langfuse
 
 ## Phase 3: UI and packaging
-- [ ] Angular chat UI with clickable citations
-- [ ] docker-compose for everything
-- [ ] README, architecture diagram, demo GIF
+- [x] Angular chat UI with clickable citations
+- [x] docker-compose for everything
+- [x] README, architecture diagram, demo GIF
 
 ## Phase 4: Agentic
 - [ ] LangGraph agent: decide to retrieve, rewrite query, retry

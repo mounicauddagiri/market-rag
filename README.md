@@ -99,6 +99,18 @@ python -m marketrag.ingest.embed      # several minutes
 pytest
 ```
 
+### Or run everything with Docker
+
+After the ingest steps above (the database volume is reused), start the API, UI and database with one command. Ollama stays on the host so it can use the GPU.
+
+```bash
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434 && brew services restart ollama   # macOS: let containers reach Ollama
+colima start --cpu 4 --memory 6
+docker compose up -d --build
+```
+
+Then open http://localhost:4200 for the chat UI, or http://localhost:8000/docs for the API.
+
 Ask a question from the command line:
 
 ```bash
