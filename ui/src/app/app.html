@@ -1,0 +1,78 @@
+<header class="top">
+  <div class="brand">
+    <span class="mark">MR</span>
+    <div>
+      <h1>MarketRAG</h1>
+      <p>Answers from SEC filings · Apple, JPMorgan, Goldman Sachs</p>
+    </div>
+  </div>
+</header>
+
+<main class="thread">
+  @if (messages().length === 0) {
+    <section class="empty">
+      <h2>Ask about a filing</h2>
+      <p>Every answer cites the passages it came from. If the filings don't say, it tells you.</p>
+      <div class="examples">
+        @for (ex of examples; track ex) {
+          <button type="button" (click)="send(ex)">{{ ex }}</button>
+        }
+      </div>
+    </section>
+  }
+
+  @for (m of messages(); track $index; let i = $index) {
+    <article class="turn">
+      <p class="q">
+        {{ m.question }}
+        @if (m.ticker) { <span class="tag">{{ m.ticker }}</span> }
+      </p>
+
+      @if (m.pending) {
+        <p class="a pending">Searching filings…</p>
+      } @else if (m.error) {
+        <p class="a error">{{ m.error }}</p>
+      } @else {
+        <p class="a">
+          @for (s of m.segments; track $index) {
+            @if (isCite(s)) {
+              <button type="button" class="cite" [class.on]="active() === 'src-' + i + '-' + s.cite"
+                      (click)="showSource(i, s.cite)">{{ s.cite }}</button>
+            } @else {
+              <span>{{ s.text }}</span>
+            }
+          }
+        </p>
+
+        @if (m.sources.length) {
+          <ol class="sources">
+            @for (src of m.sources; track src.id) {
+              <li [id]="'src-' + i + '-' + src.id" [class.on]="active() === 'src-' + i + '-' + src.id">
+                <div class="meta">
+                  <span class="num">{{ src.id }}</span>
+                  <strong>{{ src.ticker }} {{ src.form_type }} {{ src.fiscal_year }}</strong>
+                  @if (src.section) { <span class="section">{{ src.section }}</span> }
+                  <a [href]="src.source_url" target="_blank" rel="noopener">SEC.gov ↗</a>
+                </div>
+                <p class="snippet">{{ src.snippet }}…</p>
+              </li>
+            }
+          </ol>
+        }
+      }
+    </article>
+  }
+</main>
+
+<footer class="composer">
+  <select [value]="ticker() ?? ''" (change)="ticker.set($any($event.target).value || null)" aria-label="Company">
+    <option value="">All companies</option>
+    @for (t of tickers; track t) { <option [value]="t">{{ t }}</option> }
+  </select>
+  <textarea rows="1" placeholder="Ask a question about the filings…" [value]="question()"
+            (input)="question.set($any($event.target).value)" (keydown)="onKey($event)"></textarea>
+  <button type="button" class="send" [disabled]="busy() || question().trim().length < 3" (click)="send()">
+    {{ busy() ? '…' : 'Ask' }}
+  </button>
+</footer>
+<p class="note">Educational project. Not financial advice.</p>

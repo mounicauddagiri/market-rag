@@ -1,4 +1,5 @@
 from fastapi import BackgroundTasks, FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from marketrag.generation.llm import answer
@@ -6,6 +7,12 @@ from marketrag.ingest import chunk, embed
 from marketrag.retrieval.search import reset_index
 
 app = FastAPI(title="MarketRAG")
+app.add_middleware(  # let the Angular dev server call the API
+    CORSMiddleware,
+    allow_origins=["http://localhost:4200"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["*"],
+)
 ingest_state = {"status": "idle"}
 
 
