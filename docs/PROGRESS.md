@@ -43,3 +43,4 @@ Held-out set with B4 (vector): hit@5 0.58, keyword 0.50, false refusal 0.50.
 - 2026-11-30: R2 = rerank fused with vector order (RRF), pool 30. Hard 1.00/0.87, held-out 0.75/0.67 (o07 row misread by LLM). Added eval/diagnose.py.
 - 2026-11-30: Router treats "in/for/during <year>" as full-year (10-K). Hard 1.00/0.80 (h05 flipped to "Not found... However" - LLM variance), held-out 0.75/0.67.
 - 2026-12-01: REVERTED split-chunk-at-each-table (3,639 chunks): held-out 0.75 -> 0.67 hit, did not fix o06/o08.
+- 2026-12-01: R3 = hybrid (BM25 + vector) + rerank fused, now default. Hard 1.00/0.93, false refusal 0.00; held-out 0.83/0.75, false refusal 0.08. Fixed o06, o08.

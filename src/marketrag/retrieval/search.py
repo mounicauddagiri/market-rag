@@ -17,7 +17,7 @@ load_dotenv()
 DB_URL = os.environ["DATABASE_URL"]
 client = ollama.Client(host=os.environ["OLLAMA_HOST"])
 MODEL = os.environ["EMBED_MODEL"]
-MODE = os.environ.get("SEARCH_MODE", "vector")  # "hybrid" or "vector"
+MODE = os.environ.get("SEARCH_MODE", "hybrid")  # "hybrid" or "vector"
 POOL = 30    # candidates taken from each ranker before fusion / reranking
 RERANK = os.environ.get("RERANK", "1") == "1"
 RRF_K = 60

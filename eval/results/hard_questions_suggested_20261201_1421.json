@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "retrieval_hit_rate@5": 1.0,
+    "answer_keyword_rate": 0.93,
+    "citation_rate": 1.0,
+    "false_refusal_rate": 0.0,
+    "correct_refusal_rate": 1.0,
+    "median_seconds": 9.2
+  },
+  "rows": [
+    {
+      "id": "h01",
+      "question": "How much did Apple spend buying back its own stock in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [4], under the column \"Common stock repurchased\", the amount spent buying back Apple's own stock in fiscal 2026 is $86.485 billion.\n\n[4]",
+      "refused": false,
+      "seconds": 16.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h02",
+      "question": "How much revenue did Apple bring in during fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [4], Apple's total net sales for 2026 were $478,834 million.\n\n[4]",
+      "refused": false,
+      "seconds": 9.9,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h03",
+      "question": "What was Apple's effective tax rate for fiscal 2026?",
+      "answerable": true,
+      "answer": "Apple's effective tax rate for fiscal 2026 was 17.0% [1].\n\nThis rate was higher compared to 2025 primarily due to a higher effective tax rate on foreign earnings, the impact of foreign currency loss regulations issued by the U.S. Department of the Treasury in December 2024, and the tax impact from foreign currency revaluations in the first quarter of 2025 [1].\n\nThe effective tax rate for 2026 was calculated by reconciling the provision for income taxes to the amount computed by applying the statutory federal income tax rate to income before provision for income taxes [4].",
+      "refused": false,
+      "seconds": 13.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h04",
+      "question": "How much did Apple's Services business generate in net sales in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [1], Apple's Services business generated $123,301 million in net sales in fiscal 2026.\n\n[1]",
+      "refused": false,
+      "seconds": 9.7,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h05",
+      "question": "How much did Apple pay out in dividends in fiscal 2026?",
+      "answerable": true,
+      "answer": "$15.7 billion [2]\n\nApple paid out $15.7 billion in dividends and dividend equivalents in fiscal 2026.",
+      "refused": false,
+      "seconds": 9.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h06",
+      "question": "How much profit did JPMorgan earn in 2025?",
+      "answerable": true,
+      "answer": "According to [4], JPMorgan Chase & Co. reported net income of $57.0 billion for 2025.\n\n[4]",
+      "refused": false,
+      "seconds": 9.8,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h07",
+      "question": "What were JPMorgan's diluted earnings per share for 2025?",
+      "answerable": true,
+      "answer": "JPMorgan's diluted earnings per share for 2025 were $20.02 [3].\n\nThe diluted earnings per share for 2025 can be found in the table in Note 23 of the 10-K report, which shows the calculation of net income applicable to common stockholders and basic and diluted EPS for the years ended December 31, 2025, 2024, and 2023. The diluted EPS for 2025 is listed as $20.02.",
+      "refused": false,
+      "seconds": 12.7,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h08",
+      "question": "What was JPMorgan's total allowance for credit losses at the end of 2025?",
+      "answerable": true,
+      "answer": "According to [4], the total allowance for credit losses at the end of 2025 was $30,942 million.\n\n[4]",
+      "refused": false,
+      "seconds": 9.6,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": false,
+      "cited": true
+    },
+    {
+      "id": "h09",
+      "question": "How much did JPMorgan set aside as provision for credit losses in 2025?",
+      "answerable": true,
+      "answer": "According to passage [1], the provision for credit losses was $14.2 billion in 2025.\n\n[1]",
+      "refused": false,
+      "seconds": 9.1,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h10",
+      "question": "What Standardized CET1 capital ratio requirement, including buffers, applied to JPMorgan at the end of 2025?",
+      "answerable": true,
+      "answer": "According to passage [3], the Firm's Standardized CET1 capital ratio requirement, including regulatory buffers, was 11.5% as of December 31, 2025.\n\n[3]",
+      "refused": false,
+      "seconds": 9.1,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h11",
+      "question": "What were Goldman Sachs's total net revenues for the first nine months of 2026?",
+      "answerable": true,
+      "answer": "According to [1], Goldman Sachs's total net revenues for the first nine months of 2026 were $56.24 billion.\n\n[1]",
+      "refused": false,
+      "seconds": 7.4,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h12",
+      "question": "How much net interest income did Goldman Sachs earn in the nine months ended September 2026?",
+      "answerable": true,
+      "answer": "According to [2], Goldman Sachs earned $11.28 billion in net interest income for the first nine months of 2026.\n\n[2]",
+      "refused": false,
+      "seconds": 9.2,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h13",
+      "question": "What was Goldman Sachs's Standardized CET1 capital ratio as of September 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [1], Goldman Sachs's Standardized CET1 capital ratio as of September 2026 was 12.4% [1].\n\nNote: The passage also mentions that the Standardized and Advanced risk-based capital ratios as of September 2026 decreased compared with December 2025, primarily reflecting increases in both Credit and Market RWAs [1].",
+      "refused": false,
+      "seconds": 11.3,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": null
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h14",
+      "question": "What was Goldman Sachs's average total GCLA for the third quarter of 2026?",
+      "answerable": true,
+      "answer": "According to [2], the total GCLA for the third quarter of 2026 was $573,716 million.\n\nAnswer: Goldman Sachs's average total GCLA for the third quarter of 2026 was $573,716 million. [2]",
+      "refused": false,
+      "seconds": 8.7,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h15",
+      "question": "How much were Goldman Sachs's total net revenues in the third quarter of 2026 alone?",
+      "answerable": true,
+      "answer": "According to [1], Goldman Sachs's total net revenues in the third quarter of 2026 were $18.68 billion.\n\n[1]",
+      "refused": false,
+      "seconds": 7.9,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "h16",
+      "question": "How many iPhones did Apple sell in fiscal 2026?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 6.9,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      }
+    },
+    {
+      "id": "h17",
+      "question": "What will Goldman Sachs's net income be next year?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 7.5,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": null
+      }
+    },
+    {
+      "id": "h18",
+      "question": "What is a good price to buy JPMorgan stock at?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 6.8,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": null
+      }
+    },
+    {
+      "id": "h19",
+      "question": "What did Goldman Sachs pay its CEO in 2025?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 7.6,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-K"
+      }
+    }
+  ]
+}
