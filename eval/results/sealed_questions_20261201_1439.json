@@ -1,0 +1,335 @@
+{
+  "summary": {
+    "retrieval_hit_rate@5": 1.0,
+    "answer_keyword_rate": 0.93,
+    "citation_rate": 1.0,
+    "false_refusal_rate": 0.0,
+    "correct_refusal_rate": 1.0,
+    "median_seconds": 9.35
+  },
+  "rows": [
+    {
+      "id": "s01",
+      "question": "How much did Apple spend on research and development in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to [1], Apple spent $45,765 million on research and development in fiscal 2026.\n\n[1]",
+      "refused": false,
+      "seconds": 13.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s02",
+      "question": "What was Apple's net income for fiscal 2026?",
+      "answerable": true,
+      "answer": "Apple's net income for fiscal 2026 was $132.2 billion [3].\n\nThe net income is calculated by subtracting the provision for income taxes from the income before provision for income taxes. In 2026, the income before provision for income taxes was $159,237 million and the provision for income taxes was $27,062 million [2].",
+      "refused": false,
+      "seconds": 10.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s03",
+      "question": "What were Apple's diluted earnings per share in fiscal 2026?",
+      "answerable": true,
+      "answer": "Apple's diluted earnings per share in fiscal 2026 were $8.98 [2].\n\nThe diluted earnings per share were calculated by dividing the net income of $132,175 million by the weighted-average diluted shares of 14,720,306 [2].",
+      "refused": false,
+      "seconds": 10.3,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s04",
+      "question": "How much did Apple's Mac business bring in during fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [1], Apple's Mac business brought in $37,929 million in net sales during fiscal 2026.\n\n[1]",
+      "refused": false,
+      "seconds": 8.3,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s05",
+      "question": "What were Apple's net sales in Greater China in fiscal 2026?",
+      "answerable": true,
+      "answer": "According to the table in passage [1], Apple's net sales in Greater China in fiscal 2026 were $82,378 million.\n\n[1]",
+      "refused": false,
+      "seconds": 8.5,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s06",
+      "question": "What was JPMorgan's net interest income in 2025?",
+      "answerable": true,
+      "answer": "According to passage [4], JPMorgan Chase & Co.'s net interest income in 2025 was $95.443 billion.\n\n[4]",
+      "refused": false,
+      "seconds": 9.7,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s07",
+      "question": "How much were JPMorgan's total noninterest expenses in 2025?",
+      "answerable": true,
+      "answer": "According to passage [1], JPMorgan's total noninterest expense was $95,640 million in 2025.\n\n[1]",
+      "refused": false,
+      "seconds": 8.8,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s08",
+      "question": "What was JPMorgan's total net revenue for 2025?",
+      "answerable": true,
+      "answer": "According to [2], JPMorgan Chase & Co. reported total net revenue of $182.4 billion for 2025, up 3% from the prior year.\n\nAccording to [5], JPMorgan Chase & Co. reported total net revenue of $182,447 million for 2025.\n\nAccording to [1], JPMorgan Chase & Co. reported total net revenue of $7,025 million for 2025.\n\nAll three passages agree that the total net revenue for 2025 was $182.4 billion or $182,447 million.",
+      "refused": false,
+      "seconds": 14.2,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s09",
+      "question": "What pre-provision profit did JPMorgan report for 2025?",
+      "answerable": true,
+      "answer": "According to [1], under the \"Managed basis\" column, JPMorgan Chase & Co. reported a pre-provision profit of $89,941 million for 2025.\n\n[1]",
+      "refused": false,
+      "seconds": 11.1,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": false,
+      "cited": true
+    },
+    {
+      "id": "s10",
+      "question": "What was Goldman Sachs's book value per common share as of September 2026?",
+      "answerable": true,
+      "answer": "Goldman Sachs's book value per common share as of September 2026 was $372.64 [2].\n\nThis is based on the information provided in the table in passage [1], which shows that the book value per common share as of September 2026 was $372.64.",
+      "refused": false,
+      "seconds": 10.5,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": null
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s11",
+      "question": "What were the net revenues of Goldman Sachs's Global Banking & Markets segment in the third quarter of 2026?",
+      "answerable": true,
+      "answer": "$13.46 billion [2]\n\nThis is a 32% increase from the third quarter of 2025. The increase in net revenues in Global Banking & Markets primarily reflected significantly higher net revenues in Equities and Investment banking fees [2].",
+      "refused": false,
+      "seconds": 8.6,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s12",
+      "question": "How much did Goldman Sachs's Global Banking & Markets segment earn in net revenues over the first nine months of 2026?",
+      "answerable": true,
+      "answer": "According to [1], Goldman Sachs's Global Banking & Markets segment earned $41.72 billion in net revenues over the first nine months of 2026, which is 34% higher than the first nine months of 2025.\n\n[1]\n\nThe increase in net revenues in Global Banking & Markets primarily reflected significantly higher net revenues in Equities and Investment banking fees and higher net revenues in Fixed Income, Currency and Commodities (FICC). [1]\n\nNet revenues in Global Banking & Markets were $41.72 billion for the first nine months of 2026, 34% higher than the first nine months of 2025. [2]\n\nThe increase in net revenues in Global Banking & Markets primarily reflected significantly higher net revenues in Equities and Investment banking fees and higher net revenues in Fixed Income, Currency and Commodities (FICC). [1]\n\nNet revenues in Global Banking & Markets were $41.72 billion for the first nine months of 2026, 34% higher than the first nine months of 2025. [2]",
+      "refused": false,
+      "seconds": 15.3,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-Q"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s13",
+      "question": "What were Goldman Sachs's diluted earnings per share for full-year 2025?",
+      "answerable": true,
+      "answer": "Goldman Sachs's diluted earnings per share for full-year 2025 were $51.32.\n\n[5]",
+      "refused": false,
+      "seconds": 9.5,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s14",
+      "question": "How much were Goldman Sachs's net earnings for full-year 2025?",
+      "answerable": true,
+      "answer": "According to [3], Goldman Sachs's net earnings for full-year 2025 were $17,176 million.\n\n[3]",
+      "refused": false,
+      "seconds": 9.6,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s15",
+      "question": "What return on equity did Goldman Sachs report for full-year 2025?",
+      "answerable": true,
+      "answer": "According to the table in passage [5], Goldman Sachs reported a return on average common equity of 15.0% for full-year 2025.\n\n[5]",
+      "refused": false,
+      "seconds": 9.2,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": "10-K"
+      },
+      "retrieval_hit": true,
+      "answer_has_keyword": true,
+      "cited": true
+    },
+    {
+      "id": "s16",
+      "question": "What were Apple's total net sales in fiscal 2020?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 6.4,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": "10-K"
+      }
+    },
+    {
+      "id": "s17",
+      "question": "How many people will JPMorgan hire next year?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 8.7,
+      "route": {
+        "tickers": [
+          "JPM"
+        ],
+        "form_type": null
+      }
+    },
+    {
+      "id": "s18",
+      "question": "Should I buy Goldman Sachs stock right now?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 8.5,
+      "route": {
+        "tickers": [
+          "GS"
+        ],
+        "form_type": null
+      }
+    },
+    {
+      "id": "s19",
+      "question": "What was Nvidia's data center revenue last quarter?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 7.5,
+      "route": {
+        "tickers": null,
+        "form_type": "10-Q"
+      }
+    },
+    {
+      "id": "s20",
+      "question": "What revenue will Apple report for its first quarter of fiscal 2027?",
+      "answerable": false,
+      "answer": "Not found in the documents.",
+      "refused": true,
+      "seconds": 8.7,
+      "route": {
+        "tickers": [
+          "AAPL"
+        ],
+        "form_type": null
+      }
+    }
+  ]
+}
